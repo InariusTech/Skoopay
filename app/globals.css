@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0a1628;
+  --color-navy-2: #16304f;
+  --color-brand: #00c26e;
+  --color-brand-dark: #0a6640;
+  --color-brand-soft: #e8f9f2;
+  --color-page: #f4f7fb;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--color-page);
+  color: #1b2430;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+}
